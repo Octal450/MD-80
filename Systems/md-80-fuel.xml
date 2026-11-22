@@ -14,7 +14,7 @@
 					<independentVar lookup="row">propulsion/tank[0]/contents-lbs</independentVar>
 					<tableData>
 						 10   0
-						130  15
+						130  20
 					</tableData>
 				</table>
 			</function>
@@ -26,7 +26,7 @@
 					<independentVar lookup="row">propulsion/tank[1]/contents-lbs</independentVar>
 					<tableData>
 						 10   0
-						130  15
+						130  20
 					</tableData>
 				</table>
 			</function>
@@ -38,7 +38,7 @@
 					<independentVar lookup="row">propulsion/tank[2]/contents-lbs</independentVar>
 					<tableData>
 						 10   0
-						130  15
+						130  20
 					</tableData>
 				</table>
 			</function>
@@ -50,7 +50,7 @@
 					<independentVar lookup="row">propulsion/tank[3]/contents-lbs</independentVar>
 					<tableData>
 						 10   0
-						130  15
+						130  20
 					</tableData>
 				</table>
 			</function>
@@ -62,7 +62,7 @@
 					<independentVar lookup="row">propulsion/tank[4]/contents-lbs</independentVar>
 					<tableData>
 						 10   0
-						130  15
+						130  20
 					</tableData>
 				</table>
 			</function>
