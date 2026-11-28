@@ -2697,7 +2697,7 @@
 		
 		<switch name="/instrumentation/tri/rat-polarity-raw">
 			<default value="1"/>
-			<test logic="OR" value="0">
+			<test value="0">
 				/instrumentation/tri/rat-cmd le -0.5
 			</test>
 		</switch>
