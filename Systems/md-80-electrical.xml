@@ -1443,6 +1443,155 @@
 	
 	</channel>
 	
+	<channel name="CSD Gauges">
+		
+		<switch name="/systems/electrical/csd/temp-rate"> <!-- Sync with panel states -->
+			<default value="1.5"/>
+			<test value="100">
+				/systems/acconfig/autoconfig-running eq 1
+			</test>
+		</switch>
+		
+		<fcs_function name="/systems/electrical/csd/temp-cmd-l">
+			<function>
+				<max>
+					<sum>
+						<table>
+							<independentVar lookup="row">/systems/electrical/sources/idg-l/csd-rpm</independentVar>
+							<tableData>
+								 100   0
+								5000  85
+								7000  91
+							</tableData>
+						</table>
+						<quotient>
+							<property>propulsion/tat-c</property>
+							<value>4</value>
+						</quotient>
+					</sum>
+					<property>propulsion/tat-c</property>
+				</max>
+			</function>
+		</fcs_function>
+		
+		<actuator name="/systems/electrical/csd/temp-rate-l">
+			<input>/systems/electrical/csd/temp-cmd-l</input>
+			<rate_limit>/systems/electrical/csd/temp-rate</rate_limit>
+		</actuator>
+		
+		<lag_filter name="/systems/electrical/csd/temp-l">
+			<input>/systems/electrical/csd/temp-rate-l</input>
+			<c1>0.5</c1>
+		</lag_filter>
+		
+		<fcs_function name="/systems/electrical/csd/inlet-cmd-l">
+			<function>
+				<max>
+					<sum>
+						<table>
+							<independentVar lookup="row">/systems/electrical/sources/idg-l/csd-rpm</independentVar>
+							<tableData>
+								 100   0
+								5000  81
+								7000  86
+							</tableData>
+						</table>
+						<quotient>
+							<property>propulsion/tat-c</property>
+							<value>4</value>
+						</quotient>
+					</sum>
+					<property>propulsion/tat-c</property>
+				</max>
+			</function>
+		</fcs_function>
+		
+		<actuator name="/systems/electrical/csd/inlet-rate-l">
+			<input>/systems/electrical/csd/inlet-cmd-l</input>
+			<rate_limit>/systems/electrical/csd/temp-rate</rate_limit>
+		</actuator>
+		
+		<lag_filter name="/systems/electrical/csd/inlet-l">
+			<input>/systems/electrical/csd/inlet-rate-l</input>
+			<c1>0.5</c1>
+		</lag_filter>
+		
+		<summer name="/systems/electrical/csd/rise-l">
+			<input>/systems/electrical/csd/temp-l</input>
+			<input>-/systems/electrical/csd/inlet-l</input>
+		</summer>
+		
+		<fcs_function name="/systems/electrical/csd/temp-cmd-r">
+			<function>
+				<max>
+					<sum>
+						<table>
+							<independentVar lookup="row">/systems/electrical/sources/idg-r/csd-rpm</independentVar>
+							<tableData>
+								 100   0
+								5000  86
+								7000  92
+							</tableData>
+						</table>
+						<quotient>
+							<property>propulsion/tat-c</property>
+							<value>4</value>
+						</quotient>
+					</sum>
+					<property>propulsion/tat-c</property>
+				</max>
+			</function>
+		</fcs_function>
+		
+		<actuator name="/systems/electrical/csd/temp-rate-r">
+			<input>/systems/electrical/csd/temp-cmd-r</input>
+			<rate_limit>/systems/electrical/csd/temp-rate</rate_limit>
+		</actuator>
+		
+		<lag_filter name="/systems/electrical/csd/temp-r">
+			<input>/systems/electrical/csd/temp-rate-r</input>
+			<c1>0.5</c1>
+		</lag_filter>
+		
+		<fcs_function name="/systems/electrical/csd/inlet-cmd-r">
+			<function>
+				<max>
+					<sum>
+						<table>
+							<independentVar lookup="row">/systems/electrical/sources/idg-r/csd-rpm</independentVar>
+							<tableData>
+								 100   0
+								5000  82
+								7000  87
+							</tableData>
+						</table>
+						<quotient>
+							<property>propulsion/tat-c</property>
+							<value>4</value>
+						</quotient>
+					</sum>
+					<property>propulsion/tat-c</property>
+				</max>
+			</function>
+		</fcs_function>
+		
+		<actuator name="/systems/electrical/csd/inlet-rate-r">
+			<input>/systems/electrical/csd/inlet-cmd-r</input>
+			<rate_limit>/systems/electrical/csd/temp-rate</rate_limit>
+		</actuator>
+		
+		<lag_filter name="/systems/electrical/csd/inlet-r">
+			<input>/systems/electrical/csd/inlet-rate-r</input>
+			<c1>0.5</c1>
+		</lag_filter>
+		
+		<summer name="/systems/electrical/csd/rise-r">
+			<input>/systems/electrical/csd/temp-r</input>
+			<input>-/systems/electrical/csd/inlet-r</input>
+		</summer>
+	
+	</channel>
+	
 	<channel name="Overhead Lights">
 		
 		<switch name="/systems/electrical/lights/emer-pwr-on">

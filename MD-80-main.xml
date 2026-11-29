@@ -619,6 +619,7 @@
 			</covers>
 			<csd-l type="bool">1</csd-l>
 			<csd-r type="bool">1</csd-r>
+			<csd-rise type="bool">0</csd-rise>
 			<dc-tie type="bool">0</dc-tie>
 			<emer-pwr type="bool">0</emer-pwr>
 			<ext-gndsvc type="bool">0</ext-gndsvc>

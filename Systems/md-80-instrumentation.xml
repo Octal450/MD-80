@@ -3020,7 +3020,7 @@
 			</test>
 			<clipto>
 				<min>-50</min>
-				<max> 50</max>
+				<max>50</max>
 			</clipto>
 		</switch>
 		
@@ -3032,6 +3032,90 @@
 		<lag_filter name="/instrumentation/elec-meters/heater-cur">
 			<input>/systems/misc/heater-cur</input>
 			<c1>10</c1>
+		</lag_filter>
+	
+	</channel>
+	
+	<channel name="CSD Meters" execrate="2">
+		
+		<switch name="/instrumentation/csd[0]/power-avail">
+			<default value="0"/>
+			<test logic="OR" value="1">
+				/systems/electrical/bus/inst-ac-l ge 24
+				/systems/acconfig/autoconfig-running eq 1
+			</test>
+		</switch>
+		
+		<fcs_function name="/instrumentation/csd[0]/rise-to-temp">
+			<function>
+				<table>
+					<independentVar lookup="row">/systems/electrical/csd/rise-l</independentVar>
+					<tableData>
+						 0   60
+						20  140
+					</tableData>
+				</table>
+			</function>
+		</fcs_function>
+		
+		<switch name="/instrumentation/csd[0]/csd-input">
+			<default value="/instrumentation/csd[0]/csd-input"/>
+			<test logic="AND" value="/instrumentation/csd[0]/rise-to-temp">
+				/instrumentation/csd[0]/power-avail eq 1
+				/controls/electrical/csd-rise eq 1
+			</test>
+			<test value="/systems/electrical/csd/temp-l">
+				/instrumentation/csd[0]/power-avail eq 1
+			</test>
+			<clipto>
+				<min>0</min>
+				<max>180</max>
+			</clipto>
+		</switch>
+		
+		<lag_filter name="/instrumentation/csd[0]/csd">
+			<input>/instrumentation/csd[0]/csd-input</input>
+			<c1>15</c1>
+		</lag_filter>
+		
+		<switch name="/instrumentation/csd[1]/power-avail">
+			<default value="0"/>
+			<test logic="OR" value="1">
+				/systems/electrical/bus/inst-ac-r ge 24
+				/systems/acconfig/autoconfig-running eq 1
+			</test>
+		</switch>
+		
+		<fcs_function name="/instrumentation/csd[1]/rise-to-temp">
+			<function>
+				<table>
+					<independentVar lookup="row">/systems/electrical/csd/rise-r</independentVar>
+					<tableData>
+						 0   60
+						20  140
+					</tableData>
+				</table>
+			</function>
+		</fcs_function>
+		
+		<switch name="/instrumentation/csd[1]/csd-input">
+			<default value="/instrumentation/csd[1]/csd-input"/>
+			<test logic="AND" value="/instrumentation/csd[1]/rise-to-temp">
+				/instrumentation/csd[1]/power-avail eq 1
+				/controls/electrical/csd-rise eq 1
+			</test>
+			<test value="/systems/electrical/csd/temp-r">
+				/instrumentation/csd[1]/power-avail eq 1
+			</test>
+			<clipto>
+				<min>0</min>
+				<max>180</max>
+			</clipto>
+		</switch>
+		
+		<lag_filter name="/instrumentation/csd[1]/csd">
+			<input>/instrumentation/csd[1]/csd-input</input>
+			<c1>15</c1>
 		</lag_filter>
 	
 	</channel>

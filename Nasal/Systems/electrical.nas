@@ -92,6 +92,7 @@ var ELECTRICAL = {
 		battery: props.globals.getNode("/controls/electrical/battery"),
 		csdL: props.globals.getNode("/controls/electrical/csd-l"),
 		csdR: props.globals.getNode("/controls/electrical/csd-r"),
+		csdRise: props.globals.getNode("/controls/electrical/csd-rise"),
 		dcTie: props.globals.getNode("/controls/electrical/dc-tie"),
 		emerPwr: props.globals.getNode("/controls/electrical/emer-pwr"),
 		extGndSvc: props.globals.getNode("/controls/electrical/ext-gndsvc"),
@@ -128,6 +129,7 @@ var ELECTRICAL = {
 		me.Controls.apuPwrL.setBoolValue(0);
 		me.Controls.apuPwrR.setBoolValue(0);
 		me.Controls.battery.setBoolValue(0);
+		me.Controls.csdRise.setBoolValue(0);
 		me.Controls.dcTie.setBoolValue(0);
 		me.Controls.emerPwr.setBoolValue(0);
 		me.Controls.extGndSvc.setBoolValue(0);

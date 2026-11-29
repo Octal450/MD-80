@@ -406,6 +406,82 @@
 	
 	<animation>
 		<type>rotate</type>
+		<object-name>CsdTempLNeedle</object-name>
+		<property>instrumentation/csd[0]/csd</property>
+		<interpolation>
+			<entry><ind> 20</ind><dep>-135</dep></entry>
+			<entry><ind>180</ind><dep> 135</dep></entry>
+		</interpolation>
+		<axis>
+			<x>-1</x>
+			<y>0</y>
+			<z>0</z>
+		</axis>
+		<center>
+			<x-m>0</x-m>
+			<y-m>-0.21502</y-m>
+			<z-m>-0.00368</z-m>
+		</center>
+	</animation>
+	
+	<animation>
+		<type>pick</type>
+		<object-name>CsdRise</object-name>
+		<action>
+			<button>0</button>
+			<repeatable>false</repeatable>
+			<binding>
+				<command>property-assign</command>
+				<property>controls/electrical/csd-rise</property>
+				<value>1</value>
+			</binding>
+			<binding>
+				<command>nasal</command>
+				<script>core.Sound.btn1();</script>
+			</binding>
+			<mod-up>
+				<binding>
+					<command>property-assign</command>
+					<property>controls/electrical/csd-rise</property>
+					<value>0</value>
+				</binding>
+			</mod-up>
+		</action>
+	</animation>
+	<animation>
+		<type>translate</type>
+		<object-name>CsdRise</object-name>
+		<property>controls/electrical/csd-rise</property>
+		<factor>-0.0025</factor>
+		<axis>
+			<x>1</x>
+			<y>0</y>
+			<z>0</z>
+		</axis>
+	</animation>
+	
+	<animation>
+		<type>rotate</type>
+		<object-name>CsdTempRNeedle</object-name>
+		<property>instrumentation/csd[1]/csd</property>
+		<interpolation>
+			<entry><ind> 20</ind><dep>-135</dep></entry>
+			<entry><ind>180</ind><dep> 135</dep></entry>
+		</interpolation>
+		<axis>
+			<x>-1</x>
+			<y>0</y>
+			<z>0</z>
+		</axis>
+		<center>
+			<x-m>0</x-m>
+			<y-m>-0.16179</y-m>
+			<z-m>-0.00368</z-m>
+		</center>
+	</animation>
+	
+	<animation>
+		<type>rotate</type>
 		<object-name>CsdRCover</object-name>
 		<property>controls/cockpit/overhead/csd-r-cover</property>
 		<factor>-100</factor>
