@@ -1336,20 +1336,6 @@
 		<altimeter n="1">
 			<bug-input type="int">0</bug-input>
 		</altimeter>
-		<chrono n="0">
-			<started type="bool">0</started>
-			<paused type="bool">0</paused>
-			<text type="string">0' 00'</text>
-			<started-at type="int">0</started-at>
-			<elapsed-time type="int">0</elapsed-time>
-		</chrono>
-		<chrono n="1">
-			<started type="bool">0</started>
-			<paused type="bool">0</paused>
-			<text type="string">0' 00'</text>
-			<started-at type="int">0</started-at>
-			<elapsed-time type="int">0</elapsed-time>
-		</chrono>
 		<comm n="0">
 			<frequencies n="0">
 				<selected-mhz type="double">121.4</selected-mhz>
