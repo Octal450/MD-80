@@ -28,7 +28,7 @@
 			<dirt-factor>0</dirt-factor>
 			<contrast><use>instrumentation/ht9100[1]/lcd-contrast</use></contrast>
 		</parameters>
-		<object-name>mcdu1.screen</object-name>
+		<object-name>mcdu2.screen</object-name>
 	</effect>
 	
 	<animation>
