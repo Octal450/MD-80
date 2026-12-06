@@ -1043,18 +1043,6 @@
 			<c1>20</c1>
 		</lag_filter>
 		
-		<switch name="/systems/lighting/capt-fluorescent-cmd">
-			<default value="0"/>
-			<test value="/controls/lighting/capt-fluorescent">
-				/systems/electrical/bus/ac-l ge 24
-			</test>
-		</switch>
-		
-		<lag_filter name="/systems/lighting/capt-fluorescent">
-			<input>/systems/lighting/capt-fluorescent-cmd</input>
-			<c1>20</c1>
-		</lag_filter>
-		
 		<switch name="/systems/lighting/capt-floor-cmd">
 			<default value="0"/>
 			<test value="/controls/lighting/capt-floor">
@@ -1064,6 +1052,18 @@
 		
 		<lag_filter name="/systems/lighting/capt-floor">
 			<input>/systems/lighting/capt-floor-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/capt-fluorescent-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/capt-fluorescent">
+				/systems/electrical/bus/ac-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/capt-fluorescent">
+			<input>/systems/lighting/capt-fluorescent-cmd</input>
 			<c1>20</c1>
 		</lag_filter>
 		
