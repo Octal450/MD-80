@@ -35,8 +35,28 @@
 			<c1>20</c1>
 		</lag_filter>
 		
+		<lag_filter name="/controls/cockpit/capt-flood">
+			<input>/controls/lighting/capt-flood</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/capt-floor">
+			<input>/controls/lighting/capt-floor</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/capt-fluorescent">
+			<input>/controls/lighting/capt-fluorescent</input>
+			<c1>20</c1>
+		</lag_filter>
+		
 		<lag_filter name="/controls/cockpit/capt-panel">
 			<input>/controls/lighting/capt-panel</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/center-flood">
+			<input>/controls/lighting/center-flood</input>
 			<c1>20</c1>
 		</lag_filter>
 		
@@ -218,6 +238,21 @@
 		
 		<lag_filter name="/controls/cockpit/fo-digital">
 			<input>/controls/lighting/fo-digital</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/fo-flood">
+			<input>/controls/lighting/fo-flood</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/fo-floor">
+			<input>/controls/lighting/fo-floor</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/fo-fluorescent">
+			<input>/controls/lighting/fo-fluorescent</input>
 			<c1>20</c1>
 		</lag_filter>
 		
@@ -982,14 +1017,50 @@
 		
 		<switch name="/systems/lighting/capt-digital">
 			<default value="0"/>
-			<test logic="AND" value="1">
-				/systems/electrical/bus/ac-l ge 112
-				/controls/lighting/thunderstorm eq 1
-			</test>
 			<test value="/controls/lighting/capt-digital">
 				/systems/electrical/bus/ac-l ge 112
 			</test>
 		</switch>
+		
+		<switch name="/systems/lighting/capt-flood-cmd">
+			<default value="0"/>
+			<test logic="AND" value="1">
+				/systems/electrical/bus/emer-dc ge 24
+				/controls/lighting/thunderstorm eq 1
+			</test>
+			<test value="/controls/lighting/capt-flood">
+				/systems/electrical/bus/emer-dc ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/capt-flood">
+			<input>/systems/lighting/capt-flood-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/capt-fluorescent-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/capt-fluorescent">
+				/systems/electrical/bus/ac-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/capt-fluorescent">
+			<input>/systems/lighting/capt-fluorescent-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/capt-floor-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/capt-floor">
+				/systems/electrical/bus/dc-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/capt-floor">
+			<input>/systems/lighting/capt-floor-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
 		
 		<switch name="/systems/lighting/capt-panel-cmd">
 			<default value="0"/>
@@ -1006,7 +1077,7 @@
 		<switch name="/systems/lighting/center-panel-cmd">
 			<default value="0"/>
 			<test value="/controls/lighting/center-panel">
-				/systems/electrical/bus/ac-l ge 112
+				/systems/electrical/bus/dc-l ge 24
 			</test>
 		</switch>
 		
@@ -1015,12 +1086,24 @@
 			<c1>20</c1>
 		</lag_filter>
 		
-		<switch name="/systems/lighting/fgcp-digital">
+		<switch name="/systems/lighting/center-flood-cmd">
 			<default value="0"/>
 			<test logic="AND" value="1">
-				/systems/electrical/bus/ac-r ge 112
+				/systems/electrical/bus/dc-l ge 24
 				/controls/lighting/thunderstorm eq 1
 			</test>
+			<test value="/controls/lighting/center-flood">
+				/systems/electrical/bus/dc-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/center-flood">
+			<input>/systems/lighting/center-flood-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/fgcp-digital">
+			<default value="0"/>
 			<test value="/controls/lighting/fgcp-digital">
 				/systems/electrical/bus/ac-r ge 112
 			</test>
@@ -1040,14 +1123,50 @@
 		
 		<switch name="/systems/lighting/fo-digital">
 			<default value="0"/>
-			<test logic="AND" value="1">
-				/systems/electrical/bus/ac-r ge 112
-				/controls/lighting/thunderstorm eq 1
-			</test>
 			<test value="/controls/lighting/fo-digital">
 				/systems/electrical/bus/ac-r ge 112
 			</test>
 		</switch>
+		
+		<switch name="/systems/lighting/fo-flood-cmd">
+			<default value="0"/>
+			<test logic="AND" value="1">
+				/systems/electrical/bus/emer-dc ge 24
+				/controls/lighting/thunderstorm eq 1
+			</test>
+			<test value="/controls/lighting/fo-flood">
+				/systems/electrical/bus/emer-dc ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/fo-flood">
+			<input>/systems/lighting/fo-flood-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/fo-floor-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/fo-floor">
+				/systems/electrical/bus/dc-r ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/fo-floor">
+			<input>/systems/lighting/fo-floor-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/fo-fluorescent-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/fo-fluorescent">
+				/systems/electrical/bus/ac-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/fo-fluorescent">
+			<input>/systems/lighting/fo-fluorescent-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
 		
 		<switch name="/systems/lighting/fo-panel-cmd">
 			<default value="0"/>
@@ -1058,6 +1177,22 @@
 		
 		<lag_filter name="/systems/lighting/fo-panel">
 			<input>/systems/lighting/fo-panel-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/overhead-flood-cmd">
+			<default value="0"/>
+			<test logic="AND" value="1">
+				/systems/electrical/bus/dc-l ge 24
+				/controls/lighting/thunderstorm eq 1
+			</test>
+			<test value="/controls/lighting/overhead-flood">
+				/systems/electrical/bus/dc-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/overhead-flood">
+			<input>/systems/lighting/overhead-flood-cmd</input>
 			<c1>20</c1>
 		</lag_filter>
 		

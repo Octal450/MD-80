@@ -34,9 +34,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.5"
-     inkscape:cx="726"
-     inkscape:cy="2149"
+     inkscape:zoom="0.25"
+     inkscape:cx="994"
+     inkscape:cy="2278"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -1540,7 +1540,8 @@
          id="circle2"
          style="fill:#464646;fill-opacity:1;stroke:none;stroke-width:4.95214;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" /></g><g
        id="SwitchBacks-Extra"
-       inkscape:label="#g6348"><g
+       inkscape:label="#g6348"
+       style="display:none"><g
          inkscape:export-ydpi="90"
          inkscape:export-xdpi="90"
          transform="matrix(0.9,0,0,0.9,982.50192,-363.61483)"
@@ -1663,7 +1664,8 @@
            id="rect5554"
            style="opacity:1;fill:#141414;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:6;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" /></g></g><g
        id="Labels"
-       inkscape:label="#g7227"><text
+       inkscape:label="#g7227"
+       style="display:none"><text
          inkscape:export-ydpi="90"
          inkscape:export-xdpi="90"
          transform="scale(0.9999983)"
@@ -7374,7 +7376,8 @@
            id="path4"
            sodipodi:nodetypes="cc" /></g></g><g
        id="Labels-Extra"
-       inkscape:label="#g8165"><text
+       inkscape:label="#g8165"
+       style="display:none"><text
          inkscape:export-ydpi="90"
          inkscape:export-xdpi="90"
          transform="scale(1.0000051,0.9999949)"

@@ -783,7 +783,7 @@ refs 16
 96 0.968816 0.105137
 kids 0
 OBJECT poly
-name "floor_lightw"
+name "floorSwitch"
 data 41
 instrument_brightness_ratio_manual[0].001
 texture "floor_light.png"

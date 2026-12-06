@@ -16,5 +16,61 @@
 			<factor-prop>systems/lighting/fo-panel</factor-prop>
 		</emission>
 	</animation>
+	
+	<animation>
+		<type>rotate</type>
+		<object-name>floorSwitch</object-name>
+		<property>controls/cockpit/fo-floor</property>
+		<interpolation>
+			<entry><ind>0</ind><dep>-30</dep></entry>
+			<entry><ind>1</ind><dep> 30</dep></entry>
+		</interpolation>   
+		<center>
+			<x-m>0.00891</x-m>
+			<y-m>0</y-m>
+			<z-m>-0.00481</z-m>
+		</center>
+		<axis>
+			<x>0</x>
+			<y>-1</y>
+			<z>0</z>
+		</axis>
+	</animation>
+	<animation>
+		<type>pick</type>
+		<object-name>floorSwitch</object-name>
+		<action>
+			<button>0</button>
+			<button>3</button>
+			<repeatable>false</repeatable>
+			<binding>
+				<command>property-cycle</command>
+				<property>controls/lighting/fo-floor</property>
+				<value>0</value>
+				<value>0.5</value>
+				<value>1</value>
+			</binding>
+			<binding>
+				<command>nasal</command>
+				<script>core.Sound.switch1();</script>
+			</binding>
+		</action>
+		<action>
+			<button>1</button>
+			<button>4</button>
+			<repeatable>false</repeatable>
+			<binding>
+				<command>property-cycle</command>
+				<property>controls/lighting/fo-floor</property>
+				<value>1</value>
+				<value>0.5</value>
+				<value>0</value>
+			</binding>
+			<binding>
+				<command>nasal</command>
+				<script>core.Sound.switch1();</script>
+			</binding>
+		</action>
+	</animation>
 
 </PropertyList>

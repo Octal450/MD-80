@@ -38,6 +38,11 @@
 	
 	<!-- Model Imports -->
 	<model>
+		<name>Cockpit Lights</name>
+		<path>Aircraft/MD-80/Models/cockpit-lights.xml</path>
+	</model>
+	
+	<model>
 		<name>Overhead</name>
 		<path>Aircraft/MD-80/Models/Overhead/overhead.xml</path>
 		<offsets>

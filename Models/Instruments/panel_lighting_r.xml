@@ -81,12 +81,10 @@
 	</animation>
 	
 	<animation>
-		<type>rotate</type>
-		<object-name>KnobFlood</object-name>
+		<type>knob</type>
 		<object-name>KnobFloodTop</object-name>
-		<object-name>IntegrityFlood</object-name>
 		<object-name>IntegrityFloodTop</object-name>
-		<property>controls/lighting/fo-flood</property>
+		<property>controls/cockpit/fo-flood</property>
 		<interpolation>
 			<entry><ind>0</ind><dep>-135</dep></entry>
 			<entry><ind>1</ind><dep> 135</dep></entry>
@@ -101,6 +99,47 @@
 			<y>0</y>
 			<z>0</z>
 		</axis>
+		<action>
+			<binding>
+				<command>property-adjust</command>
+				<property>controls/lighting/fo-flood</property>
+				<factor>0.05</factor>
+				<min>0</min>
+				<max>1</max>
+				<wrap>false</wrap>
+			</binding>
+		</action>
+	</animation>
+	
+	<animation>
+		<type>knob</type>
+		<object-name>KnobFlood</object-name>
+		<object-name>IntegrityFlood</object-name>
+		<property>controls/cockpit/fo-fluorescent</property>
+		<interpolation>
+			<entry><ind>0</ind><dep>-135</dep></entry>
+			<entry><ind>1</ind><dep> 135</dep></entry>
+		</interpolation>
+		<center>
+			<x-m>0.00757</x-m>
+			<y-m>0.02804</y-m>
+			<z-m>-0.006946</z-m>
+		</center>
+		<axis>
+			<x>-1</x>
+			<y>0</y>
+			<z>0</z>
+		</axis>
+		<action>
+			<binding>
+				<command>property-adjust</command>
+				<property>controls/lighting/fo-fluorescent</property>
+				<factor>0.05</factor>
+				<min>0</min>
+				<max>1</max>
+				<wrap>false</wrap>
+			</binding>
+		</action>
 	</animation>
 
 </PropertyList>

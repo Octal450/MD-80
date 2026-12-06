@@ -3417,6 +3417,26 @@
 	</animation>
 	
 	<animation>
+		<type>rotate</type>
+		<object-name>CockpitFlood</object-name>
+		<property>controls/cockpit/overhead/dome</property>
+		<interpolation>
+			<entry><ind>0</ind><dep>-30</dep></entry>
+			<entry><ind>1</ind><dep> 30</dep></entry>
+		</interpolation>
+		<center>
+			<x-m>-0.00095</x-m>
+			<y-m>0</y-m>
+			<z-m>-0.10607</z-m>
+		</center>
+		<axis>
+			<x>0</x>
+			<y>1</y>
+			<z>0</z>
+		</axis>
+	</animation>
+	
+	<animation>
 		<type>knob</type>
 		<object-name>OvhdPanel</object-name>
 		<property>controls/cockpit/overhead/overhead-panel</property>
@@ -3447,7 +3467,7 @@
 	</animation>
 	
 	<animation>
-		<type>rotate</type>
+		<type>knob</type>
 		<object-name>OvhdFlood</object-name>
 		<property>controls/lighting/overhead-flood</property>
 		<interpolation>
@@ -3464,6 +3484,16 @@
 			<y>0</y>
 			<z>0</z>
 		</axis>
+		<action>
+			<binding>
+				<command>property-adjust</command>
+				<property>controls/lighting/overhead-flood</property>
+				<factor>0.05</factor>
+				<min>0</min>
+				<max>1</max>
+				<wrap>false</wrap>
+			</binding>
+		</action>
 	</animation>
 	
 	<animation>

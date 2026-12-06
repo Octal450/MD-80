@@ -722,12 +722,19 @@
 		<lighting n="0">
 			<beacon type="bool">0</beacon>
 			<capt-digital type="double">1</capt-digital>
+			<capt-flood type="double">0</capt-flood>
+			<capt-floor type="double">0</capt-floor>
+			<capt-fluorescent type="double">0</capt-fluorescent>
 			<capt-panel type="double">0</capt-panel>
+			<center-flood type="double">0</center-flood>
 			<center-panel type="double">0</center-panel>
 			<emer-lt type="double">0</emer-lt>
 			<fgcp-digital type="double">1</fgcp-digital>
 			<fgcp-panel type="double">0</fgcp-panel>
 			<fo-digital type="double">1</fo-digital>
+			<fo-flood type="double">0</fo-flood>
+			<fo-floor type="double">0</fo-floor>
+			<fo-fluorescent type="double">0</fo-fluorescent>
 			<fo-panel type="double">0</fo-panel>
 			<ground-flood-light-l type="bool">0</ground-flood-light-l>
 			<ground-flood-light-r type="bool">0</ground-flood-light-r>
@@ -735,6 +742,7 @@
 			<landing-light-n type="double">0</landing-light-n>
 			<landing-light-r type="double">0</landing-light-r>
 			<logo-lights type="bool">0</logo-lights>
+			<overhead-flood type="double">0</overhead-flood>
 			<overhead-panel type="double">0</overhead-panel>
 			<pedestal-digital type="double">1</pedestal-digital>
 			<pedestal-panel type="double">0</pedestal-panel>
