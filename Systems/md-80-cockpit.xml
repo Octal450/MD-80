@@ -1079,18 +1079,6 @@
 			<c1>20</c1>
 		</lag_filter>
 		
-		<switch name="/systems/lighting/center-panel-cmd">
-			<default value="0"/>
-			<test value="/controls/lighting/center-panel">
-				/systems/electrical/bus/dc-l ge 24
-			</test>
-		</switch>
-		
-		<lag_filter name="/systems/lighting/center-panel">
-			<input>/systems/lighting/center-panel-cmd</input>
-			<c1>20</c1>
-		</lag_filter>
-		
 		<switch name="/systems/lighting/center-flood-cmd">
 			<default value="0"/>
 			<test logic="AND" value="1">
@@ -1104,6 +1092,18 @@
 		
 		<lag_filter name="/systems/lighting/center-flood">
 			<input>/systems/lighting/center-flood-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<switch name="/systems/lighting/center-panel-cmd">
+			<default value="0"/>
+			<test value="/controls/lighting/center-panel">
+				/systems/electrical/bus/dc-l ge 24
+			</test>
+		</switch>
+		
+		<lag_filter name="/systems/lighting/center-panel">
+			<input>/systems/lighting/center-panel-cmd</input>
 			<c1>20</c1>
 		</lag_filter>
 		
