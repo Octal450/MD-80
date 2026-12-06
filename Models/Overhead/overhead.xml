@@ -3469,7 +3469,7 @@
 	<animation>
 		<type>knob</type>
 		<object-name>OvhdFlood</object-name>
-		<property>controls/lighting/overhead-flood</property>
+		<property>controls/cockpit/overhead/overhead-flood</property>
 		<interpolation>
 			<entry><ind>0</ind><dep>-135</dep></entry>
 			<entry><ind>1</ind><dep> 135</dep></entry>

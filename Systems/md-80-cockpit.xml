@@ -55,16 +55,6 @@
 			<c1>20</c1>
 		</lag_filter>
 		
-		<lag_filter name="/controls/cockpit/center-flood">
-			<input>/controls/lighting/center-flood</input>
-			<c1>20</c1>
-		</lag_filter>
-		
-		<lag_filter name="/controls/cockpit/center-panel">
-			<input>/controls/lighting/center-panel</input>
-			<c1>20</c1>
-		</lag_filter>
-		
 		<lag_filter name="/controls/cockpit/efis/adf-1[0]">
 			<input>/instrumentation/efis[0]/inputs/lh-vor-adf</input>
 			<c1>20</c1>
@@ -312,16 +302,6 @@
 			<c1>20</c1>
 		</lag_filter>
 		
-		<lag_filter name="/controls/cockpit/pedestal-digital">
-			<input>/controls/lighting/pedestal-digital</input>
-			<c1>20</c1>
-		</lag_filter>
-		
-		<lag_filter name="/controls/cockpit/pedestal-panel">
-			<input>/controls/lighting/pedestal-panel</input>
-			<c1>20</c1>
-		</lag_filter>
-		
 		<lag_filter name="/controls/cockpit/pfd1-dimmer">
 			<input>/instrumentation/du/pfd1-dimmer</input>
 			<c1>20</c1>
@@ -391,6 +371,16 @@
 		
 		<lag_filter name="/controls/cockpit/cabin-outflow-valve">
 			<input>/systems/pressurization/outflow-valve/pos</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/center-flood">
+			<input>/controls/lighting/center-flood</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/center-panel">
+			<input>/controls/lighting/center-panel</input>
 			<c1>20</c1>
 		</lag_filter>
 		
@@ -488,6 +478,16 @@
 		
 		<lag_filter name="/controls/cockpit/nlg-ind">
 			<input>/controls/cockpit/nlg-ind-cmd</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/pedestal-digital">
+			<input>/controls/lighting/pedestal-digital</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/pedestal-panel">
+			<input>/controls/lighting/pedestal-panel</input>
 			<c1>20</c1>
 		</lag_filter>
 		
@@ -931,6 +931,11 @@
 		
 		<lag_filter name="/controls/cockpit/overhead/no-smoke">
 			<input>/controls/switches/no-smoking-sign</input>
+			<c1>20</c1>
+		</lag_filter>
+		
+		<lag_filter name="/controls/cockpit/overhead/overhead-flood">
+			<input>/controls/lighting/overhead-flood</input>
 			<c1>20</c1>
 		</lag_filter>
 		
