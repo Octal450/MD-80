@@ -1135,13 +1135,13 @@
 			<a>1.0</a>
 		</specular>
 		<attenuation>
-			<c>0.8</c>
-			<l>0.06</l>
-			<q>0.02</q>
+			<c>0.2</c>
+			<l>0.02</l>
+			<q>0.01</q>
 		</attenuation>
-		<spot-exponent>500</spot-exponent>
-		<spot-cutoff>7.5</spot-cutoff>
-		<range-m>20</range-m>
+		<spot-exponent>400</spot-exponent>
+		<spot-cutoff>9</spot-cutoff>
+		<range-m>25</range-m>
 	</light>
 	
 	<light>
@@ -1177,13 +1177,13 @@
 			<a>1.0</a>
 		</specular>
 		<attenuation>
-			<c>0.8</c>
-			<l>0.06</l>
-			<q>0.02</q>
+			<c>0.2</c>
+			<l>0.02</l>
+			<q>0.01</q>
 		</attenuation>
-		<spot-exponent>500</spot-exponent>
-		<spot-cutoff>7.5</spot-cutoff>
-		<range-m>20</range-m>
+		<spot-exponent>400</spot-exponent>
+		<spot-cutoff>9</spot-cutoff>
+		<range-m>25</range-m>
 	</light>
 	
 	<animation>
