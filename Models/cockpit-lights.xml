@@ -560,8 +560,8 @@
 		</specular>
 		<attenuation>
 			<c>1.0</c>
-			<l>0.3</l>
-			<q>0.2</q>
+			<l>0.1</l>
+			<q>0.1</q>
 		</attenuation>
 		<spot-exponent>50</spot-exponent>
 		<spot-cutoff>40</spot-cutoff>
@@ -603,8 +603,8 @@
 		</specular>
 		<attenuation>
 			<c>1.0</c>
-			<l>0.3</l>
-			<q>0.2</q>
+			<l>0.1</l>
+			<q>0.1</q>
 		</attenuation>
 		<spot-exponent>50</spot-exponent>
 		<spot-cutoff>40</spot-cutoff>
