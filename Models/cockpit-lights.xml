@@ -11,10 +11,10 @@
 		<position>
 			<x-m>2.5</x-m>
 			<y-m>-0.68</y-m>
-			<z-m>1.07</z-m>
+			<z-m>1.06</z-m>
 		</position>
 		<direction>
-			<pitch-deg>32</pitch-deg>
+			<pitch-deg>34</pitch-deg>
 			<roll-deg>15</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
@@ -57,7 +57,7 @@
 			<z-m>1.08</z-m>
 		</position>
 		<direction>
-			<pitch-deg>20</pitch-deg>
+			<pitch-deg>18</pitch-deg>
 			<roll-deg>-7</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
@@ -188,7 +188,7 @@
 			<z-m>1.12</z-m>
 		</position>
 		<direction>
-			<pitch-deg>28</pitch-deg>
+			<pitch-deg>26</pitch-deg>
 			<roll-deg>20</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
@@ -231,7 +231,7 @@
 			<z-m>1.12</z-m>
 		</position>
 		<direction>
-			<pitch-deg>28</pitch-deg>
+			<pitch-deg>26</pitch-deg>
 			<roll-deg>-20</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
@@ -359,10 +359,10 @@
 		<position>
 			<x-m>2.5</x-m>
 			<y-m>0.68</y-m>
-			<z-m>1.07</z-m>
+			<z-m>1.06</z-m>
 		</position>
 		<direction>
-			<pitch-deg>32</pitch-deg>
+			<pitch-deg>34</pitch-deg>
 			<roll-deg>-15</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
@@ -405,7 +405,7 @@
 			<z-m>1.08</z-m>
 		</position>
 		<direction>
-			<pitch-deg>20</pitch-deg>
+			<pitch-deg>18</pitch-deg>
 			<roll-deg>7</roll-deg>
 			<heading-deg>0</heading-deg>
 		</direction>
