@@ -614,9 +614,9 @@
 		<name>Left Position Light Fwd</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/rednav.xml</path>
 		<offsets>
-			<x-m>27.47</x-m>
-			<y-m>-16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>-16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</offsets>
 	</model>
 	
@@ -625,9 +625,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/position-lights</property></dim-factor>
 		<position>
-			<x-m>27.47</x-m>
-			<y-m>-16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>-16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -666,9 +666,9 @@
 		<name>Left Strobe Light Fwd</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/strobe-left.xml</path>
 		<offsets>
-			<x-m>27.47</x-m>
-			<y-m>-16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>-16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</offsets>
 	</model>
 	
@@ -677,9 +677,9 @@
 		<type>spot</type>
 		<dim-factor><property>sim/model/lights/strobe/state</property></dim-factor>
 		<position>
-			<x-m>27.47</x-m>
-			<y-m>-16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>-16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -718,9 +718,9 @@
 		<name>Right Position Light Fwd</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/greennav.xml</path>
 		<offsets>
-			<x-m>27.47</x-m>
-			<y-m>16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</offsets>
 	</model>
 	
@@ -729,9 +729,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/position-lights</property></dim-factor>
 		<position>
-			<x-m>27.47</x-m>
-			<y-m>16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -770,9 +770,9 @@
 		<name>Right Strobe Light Fwd</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/strobe-right.xml</path>
 		<offsets>
-			<x-m>27.47</x-m>
-			<y-m>16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</offsets>
 	</model>
 	
@@ -781,9 +781,9 @@
 		<type>spot</type>
 		<dim-factor><property>sim/model/lights/strobe/state</property></dim-factor>
 		<position>
-			<x-m>27.47</x-m>
-			<y-m>16.02</y-m>
-			<z-m>-0.066558</z-m>
+			<x-m>27.5427</x-m>
+			<y-m>16.0922</y-m>
+			<z-m>-0.04982</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -822,9 +822,9 @@
 		<name>Left Position Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/rearnav.xml</path>
 		<offsets>
-			<x-m>29</x-m>
-			<y-m>-16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>-16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -833,9 +833,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/position-lights</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
-			<y-m>-16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>-16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>1.0</x>
@@ -874,9 +874,9 @@
 		<name>Left Strobe Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/strobe-aft.xml</path>
 		<offsets>
-			<x-m>29</x-m>
-			<y-m>-16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>-16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -885,9 +885,9 @@
 		<type>spot</type>
 		<dim-factor><property>sim/model/lights/strobe/state</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
-			<y-m>-16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>-16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>1.0</x>
@@ -926,9 +926,9 @@
 		<name>Right Position Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/rearnav.xml</path>
 		<offsets>
-			<x-m>29</x-m>
-			<y-m>16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -937,9 +937,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/position-lights</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
-			<y-m>16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>1.0</x>
@@ -978,9 +978,9 @@
 		<name>Right Strobe Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/strobe-aft.xml</path>
 		<offsets>
-			<x-m>29</x-m>
-			<y-m>16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -989,9 +989,9 @@
 		<type>spot</type>
 		<dim-factor><property>sim/model/lights/strobe/state</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
-			<y-m>16.3553</y-m>
-			<z-m>-0.044478</z-m>
+			<x-m>29.0177</x-m>
+			<y-m>16.3645</y-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>1.0</x>
@@ -1030,9 +1030,9 @@
 		<name>Left Logo Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/rearlogoL.xml</path>
 		<offsets>
-			<x-m>29</x-m>
+			<x-m>29.0177</x-m>
 			<y-m>-16.2553</y-m>
-			<z-m>-0.044478</z-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -1040,9 +1040,9 @@
 		<name>Right Logo Light Aft</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/rearlogoR.xml</path>
 		<offsets>
-			<x-m>29</x-m>
+			<x-m>29.0177</x-m>
 			<y-m>16.2553</y-m>
-			<z-m>-0.044478</z-m>
+			<z-m>-0.04207</z-m>
 		</offsets>
 	</model>
 	
@@ -1051,9 +1051,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/logo-lights</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
+			<x-m>29.0177</x-m>
 			<y-m>-16.2553</y-m>
-			<z-m>-0.044478</z-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>0.6</x>
@@ -1093,9 +1093,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/logo-lights</property></dim-factor>
 		<position>
-			<x-m>29</x-m>
+			<x-m>29.0177</x-m>
 			<y-m>16.2553</y-m>
-			<z-m>-0.044478</z-m>
+			<z-m>-0.04207</z-m>
 		</position>
 		<direction>
 			<x>0.6</x>
