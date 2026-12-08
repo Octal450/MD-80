@@ -41,6 +41,7 @@
 		<path>Aircraft/MD-80/Models/MD-80-cockpit.xml</path>
 	</model>
 	
+	<!-- Exterior Lights -->
 	<model>
 		<name>Left Landing Light</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightL.xml</path>
@@ -1129,14 +1130,7 @@
 		<range-m>25</range-m>
 	</light>
 	
-	<animation>
-		<type>noshadow</type>
-		<object-name>WheelWellsMG</object-name>
-		<object-name>SlatStrutsL</object-name>
-		<object-name>SlatStrutsR</object-name>
-	</animation>
-	
-	<!-- Wingflex -->	
+	<!-- Wingflex -->
 	<animation>
 		<type>rotate</type>
 		<object-name>AileronL</object-name>

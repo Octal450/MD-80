@@ -49,16 +49,6 @@
 		</offsets>
 	</model>
 	
-	<model>
-		<name>Left Landing Light</name>
-		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightL.xml</path>
-		<offsets>
-			<x-m>28.0196</x-m>
-			<y-m>-16.1664</y-m>
-			<z-m>-0.23</z-m>
-		</offsets>
-	</model>
-	
 	<!-- Firetank -->
 	<model>
 		<name>FiretankModel</name>
@@ -105,6 +95,17 @@
 			<x-m>20.4</x-m>
 			<y-m>0</y-m>
 			<z-m>-5.77</z-m>
+		</offsets>
+	</model>
+	
+	<!-- Exterior Lights -->
+	<model>
+		<name>Left Landing Light</name>
+		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightL.xml</path>
+		<offsets>
+			<x-m>28.0196</x-m>
+			<y-m>-16.1664</y-m>
+			<z-m>-0.23</z-m>
 		</offsets>
 	</model>
 	
@@ -1193,7 +1194,7 @@
 		<object-name>SlatStrutsR</object-name>
 	</animation>
 	
-	<!-- Wingflex -->	
+	<!-- Wingflex -->
 	<animation>
 		<type>rotate</type>
 		<object-name>AileronL</object-name>
