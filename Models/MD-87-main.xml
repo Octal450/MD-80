@@ -103,9 +103,9 @@
 		<name>Left Landing Light</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightL.xml</path>
 		<offsets>
-			<x-m>28.0196</x-m>
-			<y-m>-16.1664</y-m>
-			<z-m>-0.23</z-m>
+			<x-m>28.08182</x-m>
+			<y-m>-16.17327</y-m>
+			<z-m>-0.21096</z-m>
 		</offsets>
 	</model>
 	
@@ -114,9 +114,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/left-landing-light</property></dim-factor>
 		<position>
-			<x-m>28.1196</x-m>
-			<y-m>-16.1664</y-m>
-			<z-m>-0.23</z-m>
+			<x-m>28.08182</x-m>
+			<y-m>-16.17327</y-m>
+			<z-m>-0.21096</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -155,9 +155,9 @@
 		<name>Nose Landing Light 1</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightN.xml</path>
 		<offsets>
-			<x-m>5.36026</x-m>
+			<x-m>5.26244</x-m>
 			<y-m>-0.13963</y-m>
-			<z-m>-1.32</z-m>
+			<z-m>-1.30778</z-m>
 		</offsets>
 	</model>
 	
@@ -165,9 +165,9 @@
 		<name>Nose Landing Light 2</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightN.xml</path>
 		<offsets>
-			<x-m>5.36026</x-m>
+			<x-m>5.26244</x-m>
 			<y-m>0.13963</y-m>
-			<z-m>-1.32</z-m>
+			<z-m>-1.30778</z-m>
 		</offsets>
 	</model>
 	
@@ -176,9 +176,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/nose-landing-light</property></dim-factor>
 		<position>
-			<x-m>5.36026</x-m>
+			<x-m>5.30244</x-m>
 			<y-m>0</y-m>
-			<z-m>-1.32</z-m>
+			<z-m>-1.30778</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
@@ -217,9 +217,9 @@
 		<name>Right Landing Light</name>
 		<path>Aircraft/MD-80/Models/Effects/Lights/landinglightR.xml</path>
 		<offsets>
-			<x-m>28.0196</x-m>
-			<y-m>16.1664</y-m>
-			<z-m>-0.23</z-m>
+			<x-m>28.08182</x-m>
+			<y-m>16.17327</y-m>
+			<z-m>-0.21096</z-m>
 		</offsets>
 	</model>
 	
@@ -228,9 +228,9 @@
 		<type>spot</type>
 		<dim-factor><property>systems/exterior-lights/right-landing-light</property></dim-factor>
 		<position>
-			<x-m>28.1196</x-m>
-			<y-m>16.1664</y-m>
-			<z-m>-0.23</z-m>
+			<x-m>28.08182</x-m>
+			<y-m>16.17327</y-m>
+			<z-m>-0.21096</z-m>
 		</position>
 		<direction>
 			<x>-1.0</x>
