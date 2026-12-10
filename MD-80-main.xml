@@ -290,7 +290,7 @@
 			<path>Aircraft/MD-80/Sounds/sound.xml</path>
 			<suppress-warning type="bool">1</suppress-warning>
 		</sound>
-		<status>Pre V1.0</status>
+		<status>Advanced Production</status>
 		<systems n="0">
 			<electrical>
 				<path></path>
