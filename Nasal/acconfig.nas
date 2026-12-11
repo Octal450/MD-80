@@ -499,6 +499,8 @@ var PANEL = {
 					pts.Controls.Lighting.landingLightR.setValue(0.5);
 				}
 				
+				if (inAir) pts.Controls.Lighting.positionStrobeLights.setValue(1);
+				
 				settimer(func() {
 					if (!me.stop) {
 						if (t == 1) {
