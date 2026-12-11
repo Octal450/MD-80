@@ -673,7 +673,7 @@
 		<flight n="0">
 			<alt-elevator-trim-lever type="int">0</alt-elevator-trim-lever>
 			<dial-a-flap type="double">-1</dial-a-flap> <!-- Rounded in md-80-fcs.xml -->
-			<elevator-trim type="double">-0.24</elevator-trim> <!-- About 3.0ANU -->
+			<elevator-trim type="double">-0.24</elevator-trim> <!-- About 3ANU -->
 			<elevator-trim-lever type="int">0</elevator-trim-lever>
 			<speedbrake-arm type="bool">0</speedbrake-arm>
 		</flight>
