@@ -90,7 +90,7 @@
 			<q>0.0</q>
 		</attenuation>
 		<spot-exponent>75</spot-exponent>
-		<spot-cutoff>25</spot-cutoff>
+		<spot-cutoff>35</spot-cutoff>
 		<range-m>2500</range-m>
 	</light>
 	
@@ -204,7 +204,7 @@
 			<q>0.0</q>
 		</attenuation>
 		<spot-exponent>75</spot-exponent>
-		<spot-cutoff>25</spot-cutoff>
+		<spot-cutoff>35</spot-cutoff>
 		<range-m>2500</range-m>
 	</light>
 	
@@ -474,7 +474,7 @@
 			<q>0.0</q>
 		</attenuation>
 		<spot-exponent>75</spot-exponent>
-		<spot-cutoff>25</spot-cutoff>
+		<spot-cutoff>35</spot-cutoff>
 		<range-m>100</range-m>
 	</light>
 	
@@ -516,7 +516,7 @@
 			<q>0.0</q>
 		</attenuation>
 		<spot-exponent>75</spot-exponent>
-		<spot-cutoff>25</spot-cutoff>
+		<spot-cutoff>35</spot-cutoff>
 		<range-m>100</range-m>
 	</light>
 	
