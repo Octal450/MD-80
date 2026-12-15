@@ -635,7 +635,7 @@
 			<z>-0.25</z>
 		</direction>
 		<ambient>
-			<r>0.20</r>
+			<r>0.2</r>
 			<g>0.0</g>
 			<b>0.0</b>
 			<a>1.0</a>
@@ -740,7 +740,7 @@
 		</direction>
 		<ambient>
 			<r>0.0</r>
-			<g>0.20</g>
+			<g>0.2</g>
 			<b>0.0</b>
 			<a>1.0</a>
 		</ambient>
