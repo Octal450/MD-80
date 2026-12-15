@@ -68,20 +68,20 @@
 		</direction>
 		<ambient>
 			<r>0.25</r>
-			<g>0.25</g>
-			<b>0.25</b>
+			<g>0.225</g>
+			<b>0.2</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -130,20 +130,20 @@
 		</direction>
 		<ambient>
 			<r>0.25</r>
-			<g>0.25</g>
-			<b>0.25</b>
+			<g>0.225</g>
+			<b>0.2</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -182,20 +182,20 @@
 		</direction>
 		<ambient>
 			<r>0.25</r>
-			<g>0.25</g>
-			<b>0.25</b>
+			<g>0.225</g>
+			<b>0.2</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -243,21 +243,21 @@
 			<z>0.1</z>
 		</direction>
 		<ambient>
-			<r>0.35</r>
-			<g>0.35</g>
-			<b>0.35</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -285,21 +285,21 @@
 			<z>0.1</z>
 		</direction>
 		<ambient>
-			<r>0.35</r>
-			<g>0.35</g>
-			<b>0.35</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -347,21 +347,21 @@
 			<z>0.15</z>
 		</direction>
 		<ambient>
-			<r>0.95</r>
-			<g>0.95</g>
-			<b>0.95</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -389,21 +389,21 @@
 			<z>0.15</z>
 		</direction>
 		<ambient>
-			<r>0.95</r>
-			<g>0.95</g>
-			<b>0.95</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -452,28 +452,28 @@
 		</direction>
 		<ambient>
 			<r>0.25</r>
-			<g>0.25</g>
-			<b>0.25</b>
+			<g>0.225</g>
+			<b>0.2</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
-			<c>0.2</c>
-			<l>0.02</l>
+			<c>0.1</c>
+			<l>0.01</l>
 			<q>0.0</q>
 		</attenuation>
-		<spot-exponent>50</spot-exponent>
+		<spot-exponent>75</spot-exponent>
 		<spot-cutoff>25</spot-cutoff>
 		<range-m>100</range-m>
 	</light>
@@ -494,28 +494,28 @@
 		</direction>
 		<ambient>
 			<r>0.25</r>
-			<g>0.25</g>
-			<b>0.25</b>
+			<g>0.225</g>
+			<b>0.2</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
-			<c>0.2</c>
-			<l>0.02</l>
+			<c>0.1</c>
+			<l>0.01</l>
 			<q>0.0</q>
 		</attenuation>
-		<spot-exponent>50</spot-exponent>
+		<spot-exponent>75</spot-exponent>
 		<spot-cutoff>25</spot-cutoff>
 		<range-m>100</range-m>
 	</light>
@@ -562,7 +562,7 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
+			<r>1.0</r>
 			<g>0.0</g>
 			<b>0.0</b>
 			<a>1.0</a>
@@ -597,7 +597,7 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
+			<r>1.0</r>
 			<g>0.0</g>
 			<b>0.0</b>
 			<a>1.0</a>
@@ -647,7 +647,7 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
+			<r>1.0</r>
 			<g>0.0</g>
 			<b>0.0</b>
 			<a>1.0</a>
@@ -657,7 +657,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -687,9 +687,9 @@
 			<z>-0.25</z>
 		</direction>
 		<ambient>
-			<r>0.5</r>
-			<g>0.0</g>
-			<b>0.0</b>
+			<r>0.4</r>
+			<g>0.4</g>
+			<b>0.4</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
@@ -699,9 +699,9 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>1.0</g>
+			<b>1.0</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -709,7 +709,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -752,7 +752,7 @@
 		</diffuse>
 		<specular>
 			<r>0.0</r>
-			<g>0.98</g>
+			<g>1.0</g>
 			<b>0.0</b>
 			<a>1.0</a>
 		</specular>
@@ -761,7 +761,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -791,9 +791,9 @@
 			<z>-0.25</z>
 		</direction>
 		<ambient>
-			<r>0.5</r>
-			<g>0.0</g>
-			<b>0.0</b>
+			<r>0.4</r>
+			<g>0.4</g>
+			<b>0.4</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
@@ -803,9 +803,9 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>1.0</g>
+			<b>1.0</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -813,7 +813,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -865,7 +865,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -895,9 +895,9 @@
 			<z>-0.25</z>
 		</direction>
 		<ambient>
-			<r>0.5</r>
-			<g>0.0</g>
-			<b>0.0</b>
+			<r>0.4</r>
+			<g>0.4</g>
+			<b>0.4</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
@@ -907,9 +907,9 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>1.0</g>
+			<b>1.0</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -917,7 +917,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -969,7 +969,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -999,9 +999,9 @@
 			<z>-0.25</z>
 		</direction>
 		<ambient>
-			<r>0.5</r>
-			<g>0.0</g>
-			<b>0.0</b>
+			<r>0.4</r>
+			<g>0.4</g>
+			<b>0.4</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
@@ -1011,9 +1011,9 @@
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>1.0</g>
+			<b>1.0</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -1021,7 +1021,7 @@
 			<l>0.09</l>
 			<q>0.032</q>
 		</attenuation>
-		<spot-exponent>10</spot-exponent>
+		<spot-exponent>20</spot-exponent>
 		<spot-cutoff>45</spot-cutoff>
 		<range-m>50</range-m>
 	</light>
@@ -1062,20 +1062,20 @@
 		</direction>
 		<ambient>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
@@ -1104,20 +1104,20 @@
 		</direction>
 		<ambient>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</ambient>
 		<diffuse>
 			<r>1.0</r>
-			<g>1.0</g>
-			<b>1.0</b>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</diffuse>
 		<specular>
-			<r>0.98</r>
-			<g>0.98</g>
-			<b>0.98</b>
+			<r>1.0</r>
+			<g>0.9</g>
+			<b>0.8</b>
 			<a>1.0</a>
 		</specular>
 		<attenuation>
