@@ -521,6 +521,7 @@
 			<product>
 				<property>aero/qbar-psf</property>
 				<property>metrics/Sw-sqft</property>
+				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<toradians><property>aero/function/kCndr</property></toradians>
 				<value>-0.13</value>
 			</product>
@@ -717,6 +718,7 @@
 				<property>metrics/Sw-sqft</property>
 				<property>metrics/cbarw-ft</property>
 				<property>aero/function/kCmde</property>
+				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<toradians><property>/systems/fcs/elevator-l/final-deg</property></toradians>
 				<value>-0.215796</value>
 			</product>
@@ -729,6 +731,7 @@
 				<property>metrics/Sw-sqft</property>
 				<property>metrics/cbarw-ft</property>
 				<property>aero/function/kCmde</property>
+				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<toradians><property>/systems/fcs/elevator-r/final-deg</property></toradians>
 				<value>-0.215796</value>
 			</product>
@@ -740,8 +743,8 @@
 				<property>aero/qbar-psf</property>
 				<property>metrics/Sw-sqft</property>
 				<property>metrics/cbarw-ft</property>
-				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<property>aero/function/kCmdstab</property>
+				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<toradians><property>/systems/fcs/stabilizer/final-deg</property></toradians>
 				<value>-1.6411</value>
 			</product>
@@ -807,6 +810,7 @@
 				<property>aero/qbar-psf</property>
 				<property>metrics/Sw-sqft</property>
 				<property>metrics/bw-ft</property>
+				<property>aero/arm-factor</property> <!-- MD-87 -->
 				<toradians><property>aero/function/kCndr</property></toradians>
 				<value>0.04313</value>
 			</product>
