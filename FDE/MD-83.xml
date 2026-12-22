@@ -93,7 +93,6 @@
 			</location>
 			<capacity unit="LBS">9819</capacity>
 			<contents unit="LBS">6000</contents>
-			<standpipe unit="LBS">31</standpipe>
 			<priority>1</priority>
 			<type>JET-A1</type>
 			<temperature>50</temperature>
@@ -106,7 +105,6 @@
 			</location>
 			<capacity unit="LBS">21801</capacity>
 			<contents unit="LBS">0</contents>
-			<standpipe unit="LBS">43</standpipe>
 			<priority>1</priority>
 			<type>JET-A1</type>
 			<temperature>50</temperature>
@@ -119,7 +117,6 @@
 			</location>
 			<capacity unit="LBS">9819</capacity>
 			<contents unit="LBS">6000</contents>
-			<standpipe unit="LBS">31</standpipe>
 			<priority>1</priority>
 			<type>JET-A1</type>
 			<temperature>50</temperature>
@@ -132,7 +129,6 @@
 			</location>
 			<capacity unit="LBS">5500</capacity>
 			<contents unit="LBS">0</contents>
-			<standpipe unit="LBS">43</standpipe>
 			<priority>1</priority>
 			<type>JET-A1</type>
 			<temperature>50</temperature>
@@ -145,7 +141,6 @@
 			</location>
 			<capacity unit="LBS">8399</capacity>
 			<contents unit="LBS">0</contents>
-			<standpipe unit="LBS">43</standpipe>
 			<priority>1</priority>
 			<type>JET-A1</type>
 			<temperature>50</temperature>
