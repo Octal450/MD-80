@@ -438,15 +438,6 @@ var Sound = {
 			pts.Sim.Sound.knb1.setBoolValue(0);
 		}, 0.2);
 	},
-	ohBtn: func() {
-		if (pts.Sim.Sound.btn2.getBoolValue()) {
-			return;
-		}
-		pts.Sim.Sound.btn2.setBoolValue(1);
-		settimer(func() {
-			pts.Sim.Sound.btn2.setBoolValue(0);
-		}, 0.2);
-	},
 	switch1: func() {
 		if (pts.Sim.Sound.switch1.getBoolValue()) {
 			return;
