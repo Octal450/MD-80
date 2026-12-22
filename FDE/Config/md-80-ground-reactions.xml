@@ -203,9 +203,9 @@
 	
 	<contact type="STRUCTURE" name="BOTTOM_1">
 		<location unit="M">
-			<x>2.01021</x>
+			<x>3.72513</x>
 			<y>0</y>
-			<z>-1.20946</z>
+			<z>-1.30205</z>
 		</location>
 		<static_friction>1.0</static_friction>
 		<dynamic_friction>0.4</dynamic_friction>
@@ -216,7 +216,7 @@
 	</contact>
 	<contact type="STRUCTURE" name="BOTTOM_2">
 		<location unit="M">
-			<x>3.72513</x>
+			<x>30.6596</x>
 			<y>0</y>
 			<z>-1.30205</z>
 		</location>
